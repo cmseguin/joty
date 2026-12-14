@@ -1,5 +1,5 @@
-import type { State, Item } from './model'
-import { Status } from './model'
+import type { State, Item } from '../model'
+import { Status } from '../model'
 import yaml from 'js-yaml'
 import { LexoRank } from "lexorank";
 
